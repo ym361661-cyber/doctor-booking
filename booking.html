@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>حجز موعد - Smile Care</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>🦷 Smile Care</h2>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="booking.html">حجز موعد</a>
+        </nav>
+    </header>
+
+    <section id="booking">
+
+        <h1>احجز موعدك الآن</h1>
+
+<p>يسعدنا اختيارك لعيادتنا</p>
+
+<div class="working-hours">
+    <h3>مواعيد العمل</h3>
+    <p>السبت إلى الخميس</p>
+    <p>من 12 ظهرًا إلى 10 مساءً</p>
+    <p>الجمعة: إجازة</p>
+</div>
+        <form id="bookingForm">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="اسم المريض"
+                required
+            >
+
+            <input
+                type="tel"
+                name="phone"
+                placeholder="رقم الهاتف"
+                required
+            >
+
+            <label>تاريخ الزيارة</label>
+            <input
+    type="date"
+    name="date"
+    id="bookingDate"
+    required
+>
+            >
+
+            <label>اختر الخدمة</label>
+
+            <select name="service" required>
+                <option value="">اختر الخدمة</option>
+                <option value="تنظيف الأسنان">تنظيف الأسنان</option>
+                <option value="تبييض الأسنان">تبييض الأسنان</option>
+                <option value="تقويم الأسنان">تقويم الأسنان</option>
+                <option value="علاج التسوس">علاج التسوس</option>
+            </select>
+
+            <textarea
+                name="message"
+                placeholder="ملاحظات إضافية (اختياري)"
+            ></textarea>
+
+            <button type="submit">تأكيد الحجز</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
